@@ -17,7 +17,7 @@
 3.	Bessel filter output
 4.	Preamplifier output
 
-- So, we always use $$218*1.95*4 = 1700.4$$
+- So, we always use 218*1.95*4 = 1700.4
 
 ![image](https://github.com/Castersorium/0vbbElectronics/assets/71576144/e6c00851-2997-4145-9d95-1962ae28e994)
 

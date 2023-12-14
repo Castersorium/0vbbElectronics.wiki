@@ -12,3 +12,17 @@ recovery code saved in the NAPP cluster.
 
 # NAPP Cluster
 cupid
+
+# Computers
+
+## DAQ Computer
+
+### AnyDesk Address
+
+289840917
+
+Password: ask jxcao21@m.fudan.edu.cn
+
+## DR Control Computer
+
+_**!!!!!!Do Not Use For Other Purpose. This Computer Is Dedicated To DR Control!!!!!!**_

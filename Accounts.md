@@ -15,11 +15,21 @@ cupid
 
 # Computers
 
-## DAQ Computer
+## DAQ Laptop
 
 ### AnyDesk Address
 
 289840917
+
+### Password
+
+ask jxcao21@m.fudan.edu.cn
+
+## DAQ Computer
+
+### AnyDesk Address
+
+1909011846
 
 ### Password
 
